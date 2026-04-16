@@ -1,0 +1,17 @@
+# ブラウザプレビュー用の一時ファイル
+.superpowers/
+
+# OS生成ファイル
+.DS_Store
+Thumbs.db
+
+# エディタ設定
+.vscode/settings.json
+
+# Claude Code プロジェクト設定（機密情報を含む可能性）
+.claude/
+
+# 依存関係（後でプロジェクトが増えたとき用）
+node_modules/
+__pycache__/
+*.pyc
